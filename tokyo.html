@@ -1,0 +1,3410 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>韓國首爾 × 日本東京</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:
+        "Noto Sans TC",
+        "Microsoft JhengHei",
+        Arial,
+        sans-serif;
+
+    background:#f5f7fb;
+    color:#30343b;
+    line-height:1.7;
+}
+
+
+:root{
+    --blue:#5b8def;
+    --blue-light:#edf4ff;
+    --blue-dark:#315fae;
+
+    --purple:#9b7ede;
+    --purple-light:#f3efff;
+    --purple-dark:#7658b8;
+
+    --dark:#252b36;
+    --gray:#7b8494;
+
+    --white:#ffffff;
+
+    --shadow:
+        0 8px 25px rgba(40,55,90,.08);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:relative;
+    padding:45px 20px 40px;
+    text-align:center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dceaff 0%,
+            #eef3ff 45%,
+            #eee5ff 100%
+        );
+
+    overflow:hidden;
+}
+
+header::before{
+    content:"";
+    position:absolute;
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    background:#ffffff66;
+    top:-100px;
+    left:-80px;
+}
+
+header::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:#ffffff55;
+    right:-120px;
+    bottom:-180px;
+}
+
+.header-content{
+    position:relative;
+    z-index:2;
+}
+
+.header-title{
+    font-size:34px;
+    font-weight:900;
+    letter-spacing:2px;
+    margin:0;
+}
+
+.header-sub{
+    margin:8px 0 25px;
+    color:#626b7b;
+}
+
+/* =========================
+   MEMBER
+========================= */
+
+.members{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+}
+
+.member{
+    text-align:center;
+}
+
+.member-photo{
+    width:82px;
+    height:82px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:30px;
+    font-weight:900;
+
+    background:white;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.12);
+}
+
+.member-name{
+    margin-top:8px;
+    font-weight:800;
+}
+
+.member-role{
+    font-size:13px;
+    color:#788092;
+}
+
+.hong{
+    border:4px solid var(--blue);
+    color:var(--blue-dark);
+}
+
+.gu{
+    border:4px solid var(--purple);
+    color:var(--purple-dark);
+}
+
+/* =========================
+   NAV
+========================= */
+
+.nav{
+    position:sticky;
+    top:0;
+    z-index:50;
+
+    display:flex;
+    justify-content:center;
+    gap:8px;
+
+    padding:10px;
+
+    background:#ffffffee;
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.nav a{
+    text-decoration:none;
+    color:#555e6d;
+
+    padding:7px 15px;
+    border-radius:20px;
+
+    font-size:14px;
+    font-weight:700;
+}
+
+.nav a:hover{
+    background:#edf2ff;
+    color:var(--blue-dark);
+}
+
+/* =========================
+   MAIN
+========================= */
+
+main{
+    max-width:900px;
+    margin:auto;
+    padding:25px 15px 80px;
+}
+
+.country-title{
+    margin-top:35px;
+    margin-bottom:20px;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    font-size:25px;
+    font-weight:900;
+}
+
+/* =========================
+   DAY CARD
+========================= */
+
+.day-card{
+    background:white;
+
+    border-radius:20px;
+
+    margin-bottom:22px;
+
+    box-shadow:var(--shadow);
+
+    overflow:hidden;
+}
+
+.day-header{
+    padding:18px 20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #edf4ff,
+        #f7f9ff
+    );
+}
+
+.day-header.purple{
+    background:linear-gradient(
+        135deg,
+        #f2edff,
+        #faf8ff
+    );
+}
+
+.day-title{
+    font-size:20px;
+    font-weight:900;
+}
+
+.day-date{
+    color:#788292;
+    font-size:13px;
+}
+
+.day-content{
+    padding:15px;
+}
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+    position:relative;
+}
+
+.timeline::before{
+    content:"";
+
+    position:absolute;
+
+    left:18px;
+    top:5px;
+    bottom:5px;
+
+    width:2px;
+
+    background:#dbe5f7;
+}
+
+.timeline-item{
+    position:relative;
+
+    display:flex;
+
+    gap:14px;
+
+    padding:10px 0;
+}
+
+.timeline-dot{
+    position:relative;
+    z-index:2;
+
+    flex:none;
+
+    width:38px;
+    height:38px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:white;
+
+    border:2px solid var(--blue);
+
+    font-size:17px;
+}
+
+.purple-dot{
+    border-color:var(--purple);
+}
+
+.timeline-info{
+    flex:1;
+
+    padding:10px 13px;
+
+    border-radius:13px;
+
+    background:#f9fbff;
+}
+
+.timeline-info:hover{
+    background:#f0f5ff;
+}
+
+.time{
+    font-size:13px;
+    color:var(--blue-dark);
+    font-weight:800;
+}
+
+.place{
+    font-size:16px;
+    font-weight:850;
+}
+
+.detail{
+    margin-top:2px;
+    font-size:13px;
+    color:#737d8d;
+}
+
+
+
+.tag{
+    display:inline-block;
+
+    margin-top:5px;
+    margin-right:5px;
+
+    padding:2px 8px;
+
+    border-radius:20px;
+
+    background:#edf3ff;
+
+    color:#5478c8;
+
+    font-size:12px;
+}
+
+.tag-purple{
+    background:#f0eaff;
+    color:#8063bb;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.buttons{
+    margin-top:8px;
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+}
+
+.btn{
+    display:inline-block;
+
+    padding:5px 10px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    background:#eaf1ff;
+
+    color:#456dbd;
+
+    font-size:12px;
+
+    font-weight:700;
+}
+
+.btn:hover{
+    background:#dce8ff;
+}
+
+.btn-purple{
+    background:#eee8ff;
+    color:#765bb0;
+}
+
+/* =========================
+   INFO CARD
+========================= */
+
+.info-card{
+    background:white;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow);
+}
+
+.info-card h3{
+    margin-top:0;
+}
+
+/* =========================
+   HOTEL
+========================= */
+
+.hotel{
+    border-left:6px solid var(--blue);
+}
+
+.hotel.japan{
+    border-left-color:var(--purple);
+}
+
+.address{
+    padding:10px 12px;
+
+    background:#f7f9fc;
+
+    border-radius:10px;
+
+    font-size:14px;
+}
+
+/* =========================
+   TRANSPORT
+========================= */
+
+.transport{
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(230px,1fr));
+
+    gap:12px;
+}
+
+.transport-box{
+    padding:15px;
+
+    border-radius:14px;
+
+    background:#f8faff;
+
+    border:1px solid #e1e8f5;
+}
+
+.transport-box h4{
+    margin:0 0 5px;
+}
+
+/* =========================
+   PACKING
+========================= */
+
+.packing{
+    margin-top:35px;
+}
+
+.packing-intro{
+    text-align:center;
+    color:#737d8c;
+    font-size:14px;
+    margin-bottom:18px;
+}
+
+
+   這裡就是你之前說的「不要那麼多框框」
+   改成簡潔列表
+*/
+
+.pack-category{
+    background:white;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    box-shadow:var(--shadow);
+}
+
+.pack-category h3{
+    margin:0 0 12px;
+
+    font-size:17px;
+}
+
+.pack-item{
+    display:grid;
+
+    grid-template-columns:1fr auto auto;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:11px 4px;
+
+    border-bottom:1px solid #edf0f5;
+}
+
+.pack-item:last-child{
+    border-bottom:none;
+}
+
+.pack-name{
+    font-size:15px;
+}
+
+/* checkbox */
+
+.person-check{
+    display:flex;
+    align-items:center;
+    gap:5px;
+
+    font-size:12px;
+    font-weight:800;
+}
+
+.person-check input{
+    display:none;
+}
+
+.heart{
+    cursor:pointer;
+
+    font-size:22px;
+
+    transition:.2s;
+}
+
+.heart:hover{
+    transform:scale(1.15);
+}
+
+.heart.hong-heart{
+    color:#b8c9ee;
+}
+
+.heart.gu-heart{
+    color:#d6c7f3;
+}
+
+.person-check input:checked + .heart{
+    transform:scale(1.1);
+}
+
+.hong-check input:checked + .heart{
+    color:var(--blue);
+}
+
+.gu-check input:checked + .heart{
+    color:var(--purple);
+}
+
+/* =========================
+   PACKING SUMMARY
+========================= */
+
+.summary{
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin:15px 0 25px;
+}
+
+.summary-box{
+    padding:12px 20px;
+
+    border-radius:14px;
+
+    background:white;
+
+    box-shadow:var(--shadow);
+
+    text-align:center;
+}
+
+.summary-number{
+    font-size:23px;
+    font-weight:900;
+}
+
+.summary-label{
+    font-size:12px;
+    color:#788291;
+}
+
+/* =========================
+   TOP BUTTON
+========================= */
+
+.top{
+    display:block;
+
+    width:max-content;
+
+    margin:25px auto;
+
+    padding:8px 18px;
+
+    background:white;
+
+    border-radius:20px;
+
+    text-decoration:none;
+
+    color:#667085;
+
+    box-shadow:var(--shadow);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+
+    padding:35px 15px;
+
+    background:#252b36;
+
+    color:#dce2ed;
+
+    font-size:13px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    .header-title{
+        font-size:25px;
+    }
+
+    .members{
+        gap:20px;
+    }
+
+    .member-photo{
+        width:68px;
+        height:68px;
+        font-size:24px;
+    }
+
+    .nav{
+        overflow-x:auto;
+        justify-content:flex-start;
+    }
+
+    .nav a{
+        white-space:nowrap;
+    }
+
+    .day-header{
+        padding:15px;
+    }
+
+    .day-title{
+        font-size:18px;
+    }
+
+    .pack-item{
+        grid-template-columns:1fr auto auto;
+        gap:8px;
+    }
+
+    .person-check{
+        flex-direction:column;
+        gap:0;
+    }
+    
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header id="top">
+
+<div class="header-content">
+
+    <h1 class="header-title">
+      8/18-8/26  🇰🇷 首爾 × 🇯🇵 東京
+    </h1>
+
+<div class="member-group">
+     <div class="member" onclick="showCard('hong')">
+      <img src="hong.jpg" alt="洪洪">
+      <span>洪洪</span>
+      <div class="member-card" id="gu-card">
+      </div>
+    </div>
+        <div class="member" onclick="showCard('gu')">
+      <img src="gu.jpg" alt="小榕">
+      <span>小榕</span>
+  
+      </div>
+    </div>
+  </div>
+
+</header>
+
+<style>
+.member-group {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  color: white;
+}
+
+.member img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.8);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+  margin-bottom: 6px;
+}
+
+
+.member span {
+  display: block;
+  margin-top: 5px;
+  font-weight: bold;
+  color: #023a5a;
+}
+
+/* 小卡片樣式 */
+.member-card {
+  display: none; 
+  position: absolute;
+  top: 100%; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+  background: #f0f8ff;
+  border: 2px solid #bed9e9;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 8px;
+  box-shadow: 0 4px 6px rgba(189, 184, 184, 0.2);
+  z-index: 10;
+}
+.member-card h3 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  color: #023a5a;
+}
+.member-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #072333;
+}
+/* =========================
+   原宿購物區
+========================= */
+
+.shopping-item .timeline-info {
+  width: 100%;
+}
+
+.shopping-subtitle {
+  margin-top: 5px;
+  margin-bottom: 14px;
+
+  color: #8b5cf6;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* 店家 Grid */
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+
+  margin-top: 12px;
+}
+
+
+/* 店家卡片 */
+
+.shop-card {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 58px;
+  padding: 10px 11px;
+
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(139, 92, 246, 0.12);
+  border-radius: 14px;
+
+  text-decoration: none;
+  color: #29252f;
+
+  box-shadow:
+    0 3px 10px rgba(50, 30, 80, 0.05);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+
+/* Hover */
+
+.shop-card:hover {
+  transform: translateY(-3px);
+
+  background: #fff;
+
+  border-color: rgba(139, 92, 246, 0.35);
+
+  box-shadow:
+    0 8px 20px rgba(80, 50, 120, 0.12);
+}
+
+
+/* 店家 Icon */
+
+.shop-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+
+  margin-right: 9px;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #f3e8ff,
+    #ede9fe
+  );
+
+  font-size: 17px;
+}
+
+
+/* 店名 */
+
+.shop-name {
+  display: block;
+
+  font-size: 12px;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+
+/* 類型 */
+
+.shop-type {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #9a93a3;
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+
+/* =========================
+   底部提示
+========================= */
+
+.shopping-note {
+  margin-top: 12px;
+  padding: 9px 12px;
+
+  border-radius: 10px;
+
+  background: #faf7ff;
+  color: #8b5cf6;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  text-align: center;
+}
+
+
+/* =========================
+   手機版
+========================= */
+
+@media (max-width: 480px) {
+
+  .shop-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .shop-card {
+    min-height: 54px;
+    padding: 8px;
+  }
+
+  .shop-icon {
+    width: 30px;
+    height: 30px;
+
+    margin-right: 7px;
+
+    font-size: 15px;
+  }
+
+  .shop-name {
+    font-size: 11px;
+  }
+
+  .shop-type {
+    font-size: 8px;
+  }
+}
+
+</style>
+
+</header>
+
+
+<!-- =========================
+     NAV
+========================= -->
+
+<nav class="nav">
+
+<a href="#korea">🇰🇷 首爾</a>
+
+<a href="#korea-hotel">🏨 飯店</a>
+
+<a href="#japan">🇯🇵 東京</a>
+
+<a href="#packing">🎒 行李</a>
+
+</nav>
+
+
+<main>
+
+
+<!-- =====================================================
+     KOREA
+===================================================== -->
+
+<h2 class="country-title" id="korea">
+🇰🇷 韓國首爾
+</h2>
+
+
+<!-- =========================
+     HOTEL
+========================= -->
+
+<div class="info-card hotel" id="korea-hotel">
+
+<h3>🏨 Hotel Home</h3>
+
+<div class="address">
+<div class="buttons">
+
+<a class="btn"
+href="https://naver.me/IFEU6fdR"target="_blank">
+
+📍 Naver Maps
+
+</a>
+
+</div>
+
+
+
+
+🚇 從 1 號線永登浦站步行約 5 分鐘
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     8/18
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header">
+
+<div>
+
+<div class="day-title">
+📅 8/18（一）｜抵達首爾
+</div>
+
+<div class="day-date">
+第一天
+</div>
+
+</div>
+
+🇰🇷
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🥩
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Sinsoldon 烤肉
+</div>
+
+<div class="time">
+11:00–22:30
+</div>
+
+
+<div class="buttons">
+
+<a class="btn"
+href="https://naver.me/Ghw4vmsE"
+target="_blank">
+
+📍 Naver Maps
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🛍️
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+APM Place
+</div>
+
+<div class="detail">
+東大門夜間服飾批發商場
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🛍️
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+APM LUXE
+</div>
+
+<div class="detail">
+東大門夜間購物
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🛍️
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+APM
+</div>
+
+<div class="detail">
+東大門逛街
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     8/19
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header">
+
+<div>
+
+<div class="day-title">
+📅 8/19（二）｜安國 × 弘大
+</div>
+
+<div class="day-date">
+韓屋、咖啡、香氛、弘大逛街
+</div>
+
+</div>
+
+🇰🇷
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🥯
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+倫敦貝果博物館 安國店
+</div>
+
+<div class="time">
+07:00–18:00
+</div>
+
+<div class="detail">
+📍 安國站附近
+</div>
+
+<div class="buttons">
+
+<a class="btn btn-purple"
+href="https://naver.me/xNLZDTek"
+target="_blank">
+
+📍 Naver Maps
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🥐
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Artist Bakery
+</div>
+<div class="detail">
+必吃：鹽可頌
+</div>
+
+<div class="time">
+07:30–20:00
+</div>
+
+<div class="buttons">
+
+<a class="btn btn-purple"
+href="https://naver.me/5UEc0uzr"
+target="_blank">
+
+📍 Naver Maps
+
+</a>
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🌸
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Hetras
+</div>
+
+<div class="detail">
+香氛、香水
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+📝
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+InOurMansion
+</div>
+
+<div class="detail">
+文具、生活雜貨
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🎁
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Zero Space
+</div>
+
+<div class="detail">
+韓國特色小物
+</div>
+
+</div>
+
+</div>
+
+
+<!-- 弘大 -->
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🍗
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+匠人辣炒雞 弘大店
+</div>
+
+<div class="time">
+11:00–24:00
+</div>
+
+<div class="detail">
+最後點餐 23:00
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+👕
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Ko Clo
+</div>
+
+<div class="detail">
+弘大服飾
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🍗
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Puradak 炸雞
+</div>
+
+<div class="time">
+12:00–00:00
+</div>
+
+<div class="detail">
+明洞宵夜
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     8/20
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header">
+
+<div>
+
+<div class="day-title">
+📅 8/20（三）｜聖水 × 明洞 × 永登浦
+</div>
+
+<div class="day-date">
+咖啡廳 × 逛街 ×美食
+</div>
+
+</div>
+
+🇰🇷
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🍳
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Egg Drop 上往十理站(207)
+</div>
+
+<div class="time">
+08:30–22:00
+</div>
+
+<div class="buttons">
+
+<a class="btn"
+href="https://naver.me/xVRIKZ5I"
+target="_blank">
+
+📍 Naver Maps
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🍵
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+NUDAKE 聖水
+</div>
+
+<div class="time">
+11:00–21:00
+</div>
+
+<div class="detail">
+聖水熱門甜點咖啡
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🍦
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Madman Gelato
+</div>
+
+<div class="time">
+11:30–21:00
+</div>
+
+<div class="detail">
+🍫 杜拜巧克力冰淇淋
+</div>
+
+</div>
+
+</div>
+
+
+<!-- 明洞 -->
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🥟
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+明洞餃子
+</div>
+
+<div class="time">
+10:30–21:00
+</div>
+
+<div class="detail">
+🚇 明洞站 8 號出口步行約 3 分鐘
+</div>
+
+<div class="buttons">
+
+<a class="btn"
+href="https://www.google.com/maps/search/?api=1&query=Myeongdong+Kyoja"
+target="_blank">
+
+📍 地圖
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🐷
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+滿足五香豬腳
+</div>
+
+<div class="time">
+11:30–22:00
+</div>
+
+<div class="detail">
+📍 市廳站附近
+</div>
+
+<div class="buttons">
+
+<a class="btn"
+href="https://bobbytravel.tw/manjok-ohyang-jokbal/"
+target="_blank">
+
+📖 介紹
+
+</a>
+
+<a class="btn"
+href="https://naver.me/xD8IY15n"
+target="_blank">
+
+📍 Naver Maps
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🍲
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+남파랑국밥
+</div>
+
+<div class="time">
+10:00–22:00
+</div>
+
+<div class="detail">
+🐷 豬肉湯飯<br>
+🚇 市政廳站 7 號出口
+</div>
+
+
+<div class="buttons">
+
+<a class="btn"
+href="https://www.threads.com/@_chnini/post/DRHRG54kt1K"
+target="_blank">
+
+📖 介紹
+
+</a>
+
+<a class="btn"
+href="https://naver.me/GHL3MToO"
+target="_blank">
+
+📍 Naver Maps
+
+</a>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     8/21
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header">
+
+<div>
+
+<div class="day-title">
+📅 8/21（四）｜首爾 → 東京
+</div>
+
+<div class="day-date">
+韓國旅程結束 🇰🇷 → 日本 🇯🇵
+</div>
+
+</div>
+
+✈️
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+🧳
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+飯店退房
+</div>
+
+<div class="detail">
+確認護照、手機、錢包、隨身物品
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot">
+✈️
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+9:00前往機場
+</div>
+
+<div class="detail">
+準備前往日本東京
+</div>
+</div>
+<!-- ✈️ 航班資訊圖片 -->
+    <div class="flight-image">
+        <img src="flight.png" alt="東京航班起飛與降落時間">
+    </div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     JAPAN
+===================================================== -->
+
+<h2 class="country-title" id="japan">
+🇯🇵 日本東京
+</h2>
+
+
+<div class="info-card hotel japan">
+
+<h3>🏨 The Barn Tokyo</h3>
+
+<div class="address">
+<a class="btn"
+href="https://maps.app.goo.gl/K8GPVTsDrXDW8u689"target="_blank">
+
+📍 GOOGLE Maps
+
+</a>
+
+</div>
+🚇 JR 鶯谷站附近
+
+
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     8/22
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header purple">
+
+<div>
+
+<div class="day-title">
+📅 8/22（六）｜築地 × 原宿
+</div>
+
+<div class="day-date">
+海鮮 × 神社 × 逛街
+</div>
+
+</div>
+
+🇯🇵
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+
+<!-- 築地市場 -->
+<div class="timeline-item">
+  <div class="timeline-dot purple-dot">🐟</div>
+
+  <div class="timeline-info">
+    <div class="place">築地市場</div>
+
+    <div class="time">06:00–15:00</div>
+
+    <div class="detail">
+      🚇 築地站 H11｜步行約 1 分鐘
+    </div>
+
+    <a class="btn map-btn"
+       href="https://www.google.com/maps/search/?api=1&query=築地市場"
+       target="_blank"
+       rel="noopener">
+      📍 Google Maps
+    </a>
+  </div>
+</div>
+
+
+<!-- 明治神宮 -->
+<div class="timeline-item">
+  <div class="timeline-dot purple-dot">⛩️</div>
+
+  <div class="timeline-info">
+    <div class="place">明治神宮</div>
+
+
+    <a class="btn map-btn"
+       href="https://www.google.com/maps/search/?api=1&query=明治神宮"
+       target="_blank"
+       rel="noopener">
+      📍 Google Maps
+    </a>
+  </div>
+</div>
+
+
+<!-- 東鄉神社 -->
+<div class="timeline-item">
+  <div class="timeline-dot purple-dot">⛩️</div>
+
+  <div class="timeline-info">
+    <div class="place">東鄉神社</div>
+
+    <a class="btn map-btn"
+       href="https://www.google.com/maps/search/?api=1&query=東郷神社"
+       target="_blank"
+       rel="noopener">
+      📍 Google Maps
+    </a>
+  </div>
+</div>
+
+
+<!-- 原宿購物區 -->
+<div class="timeline-item shopping-item">
+
+  <div class="timeline-dot purple-dot">👟</div>
+
+  <div class="timeline-info">
+
+    <div class="place">原宿購物區</div>
+
+    <div class="detail shopping-subtitle">
+      
+    </div>
+
+    <div class="shop-grid">
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=ASICS+HARAJUKU+FLAGSHIP"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🏃</span>
+        <span class="shop-name">ASICS FLAGSHIP</span>
+      </a>
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=HOKA+Harajuku"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🥾</span>
+        <span class="shop-name">HOKA</span>
+
+      </a>
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=New+Balance+HARAJUKU"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">👟</span>
+        <span class="shop-name">New Balance</span>
+      </a>
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=BEAMS+HARAJUKU"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🧥</span>
+        <span class="shop-name">BEAMS</span>
+      </a>
+
+      <a class="shop-card"
+         href="https://maps.app.goo.gl/AChUEHYos6zw7XqbA"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🥾</span>
+        <span class="shop-name">SALOMON</span>
+      </a>
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=Union+Tokyo"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🧢</span>
+        <span class="shop-name">Union Tokyo</span>
+      </a>
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=Human+Made+Harajuku"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🐯</span>
+        <span class="shop-name">Human Made</span>
+      </a>
+
+      <a class="shop-card"
+         href="https://maps.app.goo.gl/AKAoPZWvaVbAjXYX7"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">👟</span>
+        <span class="shop-name">BILLY'S ENT</span>
+      </a>
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=9090+Harajuku"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🔥</span>
+        <span class="shop-name">9090</span>
+
+      </a>
+
+      <a class="shop-card"
+         href="https://www.google.com/maps/search/?api=1&query=BAPE+Harajuku"
+         target="_blank"
+         rel="noopener">
+        <span class="shop-icon">🦍</span>
+        <span class="shop-name">BAPE</span>
+      </a>
+
+    </div>
+
+ 
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     8/23
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header purple">
+
+<div>
+
+<div class="day-title">
+📅 8/23（日）｜淺草 × 澀谷 × 東京鐵塔
+</div>
+
+</div>
+
+🇯🇵
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🥪
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Ginza Brazil 淺草
+</div>
+
+<div class="detail">
+必吃：豬排三明治
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🏮
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+雷門
+</div>
+
+
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+⛩️
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+淺草寺
+</div>
+
+<div class="time">
+06:00–17:00
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🏮
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+仲見世通
+</div>
+
+<div class="time">
+10:00–18:00
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🌉
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+吾妻橋
+</div>
+
+<div class="detail">
+📷 東京晴空塔拍攝點
+</div>
+
+<div class="buttons">
+
+<a class="btn btn-purple"
+href="https://maps.app.goo.gl/VzrHwhSWQxa8jzrC6?g_st=ic"
+target="_blank">
+
+📍 GOOGLE MAPS
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🌇
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+17:30｜SHIBUYA SKY
+</div>
+
+<div class="detail">
+🎫 已買票
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+👕
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Freak's Store
+</div>
+
+<div class="detail">
+澀谷購物
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🥩
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Niigata Katsudon Tarekatsu
+</div>
+
+<div class="time">
+11:00–22:30
+</div>
+
+<div class="detail">
+🍱 新潟炸豬排丼
+</div>
+
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🏪
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+7-Eleven 港區芝3丁目店
+<div class="buttons">
+<div class="detail">
+赤羽橋車站E21
+</div>
+</div>
+<a class="btn btn-purple"
+href="https://maps.app.goo.gl/k6otzKnZjce7ecfJ7"
+target="_blank">
+
+📍 GOOGLE MAPS
+
+</a>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     8/24
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header purple">
+
+<div>
+
+<div class="day-title">
+📅 8/24（一）｜敘敘苑 × 新宿
+</div>
+
+</div>
+
+🇯🇵
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🥩
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+11:30｜叙叙苑 東京オペラシティ53F
+</div>
+
+<div class="detail">
+
+已訂位
+
+🚇 京王新線「初台站」
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🥐
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+noix de beurre 新宿伊勢丹店
+</div>
+
+<div class="time">
+10:00–20:00
+</div>
+
+<div class="detail">
+📍 新宿伊勢丹本館 B1F
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🍛
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+Joto Curry
+</div>
+
+<div class="time">
+11:00–21:00
+</div>
+
+<div class="detail">
+澀谷
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     8/25
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header purple">
+
+<div>
+
+<div class="day-title">
+📅 8/25（二）｜鎌倉 Kamakura
+</div>
+
+<div class="day-date">
+江之島 × 七里濱 × 鎌倉
+</div>
+
+</div>
+
+🇯🇵
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🚃
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+09:00｜上野出發
+</div>
+
+<div class="detail">
+
+上野 → 大船：約 1 小時<br>
+大船 → 湘南江之島：約 15 分鐘
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🚃
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+11:00–11:30｜湘南江之島
+</div>
+
+<div class="detail">
+轉乘江之電
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🎫
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+江之電一日券「のりおりくん」
+</div>
+
+<div class="detail">
+江之電全線不限次數上下車
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🥞
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+12:00｜bills 七里ヶ浜
+</div>
+
+<div class="detail">
+
+🎫 已預約<br>
+🚃 江之電七里ヶ浜站步行約 3 分鐘
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🏀
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+鎌倉高校前站
+</div>
+
+<div class="detail">
+📷 《灌籃高手》平交道
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🪷
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+長谷寺
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🗿
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+鎌倉大佛・高德院
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🍡
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+小町通
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+⛩️
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+鶴岡八幡宮
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🌅
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+18:00｜七里濱海灘
+</div>
+
+<div class="detail">
+📷 Shichirigahama Parking Area
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     8/26
+========================= -->
+
+<section class="day-card">
+
+<div class="day-header purple">
+
+<div>
+
+<div class="day-title">
+📅 8/26（三）｜東京 → 台灣
+</div>
+
+<div class="day-date">
+旅行結束 ✈️
+</div>
+
+</div>
+
+💙💜
+
+</div>
+
+
+<div class="day-content">
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+🧳
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+整理行李
+</div>
+
+<div class="detail">
+確認護照、手機、錢包、戰利品
+</div>
+
+</div>
+
+</div>
+
+
+<div class="timeline-item">
+
+<div class="timeline-dot purple-dot">
+✈️
+</div>
+
+<div class="timeline-info">
+
+<div class="place">
+22:40｜飛機回台
+</div>
+
+</div>
+<!-- ✈️ 航班資訊圖片 -->
+    <div class="flight-image">
+        <img src="totpe.png" alt="回台時間">
+    </div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     PACKING
+===================================================== -->
+<section class="day-card">
+
+
+<div>
+
+<h2 class="country-title packing" id="packing">
+🎒 行李清單
+</h2>
+
+
+
+<!-- 證件 -->
+
+<div class="pack-category">
+
+<h3>📑 重要證件</h3>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+護照
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+機票／登機證
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+身分證
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+旅平險
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+</div>
+
+
+<!-- 衣物 -->
+
+<div class="pack-category">
+
+<h3>👕 衣物</h3>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+換洗衣物
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+內衣褲
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+襪子
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+薄外套
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+拖鞋
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+墨鏡、帽子
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+</div>
+
+
+<!-- 電子 -->
+
+<div class="pack-category">
+
+<h3>📱 電子用品</h3>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+行動電源
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+充電線
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+轉接頭、變壓器
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+耳機
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+</div>
+
+
+<!-- 盥洗 -->
+
+<div class="pack-category">
+
+<h3>🧴 盥洗用品</h3>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+牙刷／牙膏
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+洗面乳
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+毛巾
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+化妝品
+</div>
+
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+濕紙巾、面紙
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+<div class="pack-item">
+
+<div class="pack-name">
+酒精
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+</div>
+
+
+<!-- 藥品 -->
+
+<div class="pack-category">
+
+<h3>💊 藥品</h3>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+腸胃藥
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+止痛藥
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+感冒藥
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+<div class="pack-item">
+
+<div class="pack-name">
+延經藥
+</div>
+
+
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+</div>
+
+
+<!-- 旅行 -->
+
+<div class="pack-category">
+
+<h3>🧳 旅行必備</h3>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+T-money交通卡
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+韓元／日幣
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+行李袋
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+
+<div class="pack-item">
+
+<div class="pack-name">
+折疊傘
+</div>
+
+<label class="person-check hong-check">
+洪
+<input type="checkbox">
+<span class="heart hong-heart">♡</span>
+</label>
+
+<label class="person-check gu-check">
+古
+<input type="checkbox">
+<span class="heart gu-heart">♡</span>
+</label>
+
+</div>
+
+</div>
+
+
+<a class="top" href="#top">
+↑ TOP
+</a>
+
+</main>
+
+
+<footer>
+
+💙 洪 × 古 💜
+
+<br>
+
+🇰🇷 Seoul 08/18–08/21
+<br>
+🇯🇵 Tokyo 08/21–08/26
+
+<br><br>
+
+© 2026 Our Trip
+
+</footer>
+
+
+<script>
+
+/* =========================
+   心形打勾
+========================= */
+
+document.querySelectorAll(
+    ".person-check input"
+).forEach(function(input){
+
+    input.addEventListener(
+        "change",
+        function(){
+
+            const heart =
+                this.nextElementSibling;
+
+            if(this.checked){
+
+                if(
+                    this.parentElement
+                    .classList
+                    .contains("hong-check")
+                ){
+
+                    heart.innerHTML = "♥";
+
+                }else{
+
+                    heart.innerHTML = "♥";
+
+                }
+
+            }else{
+
+                heart.innerHTML = "♡";
+
+            }
+
+        }
+    );
+
+});
+
+
+/* =========================
+   防止點擊 label 時跳動
+========================= */
+
+document.querySelectorAll(
+    ".heart"
+).forEach(function(heart){
+
+    heart.addEventListener(
+        "click",
+        function(e){
+
+            e.stopPropagation();
+
+        }
+    );
+
+});
+
+</script>
+
+</body>
+</html>
